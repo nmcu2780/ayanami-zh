@@ -1,6 +1,6 @@
 {
   "name": "ayanami-zh-translation",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
   "engines": { "node": ">=24" },
@@ -8,6 +8,7 @@
     "source": "node scripts/source.ts",
     "check": "node scripts/check.ts",
     "todo": "node scripts/todo.ts",
+    "apply": "node scripts/apply.ts",
     "build": "node scripts/build.ts",
     "upstream": "node scripts/upstream.ts"
   }
