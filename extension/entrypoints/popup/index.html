@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>绫波育成计划 简体中文</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header>
+    <h1>绫波育成计划</h1>
+    <p>简体中文 <span id="version"></span></p>
+  </header>
+  <main>
+    <label class="row"><span>启用汉化</span><input type="checkbox" role="switch" id="enabled"></label>
+    <label class="row"><span>自动更新译文</span><input type="checkbox" role="switch" id="autoUpdate"></label>
+    <label class="row"><span>未翻译的句子显示</span>
+      <select id="fallback"><option value="ja">日语原文</option><option value="en">英语</option></select>
+    </label>
+    <section aria-labelledby="progress">
+      <div class="row"><h2 id="progress">翻译进度</h2><strong id="total"></strong></div>
+      <ul id="parts"></ul>
+    </section>
+    <p id="note" role="status"></p>
+  </main>
+  <footer>
+    <button type="button" id="update">检查更新</button>
+    <button type="button" id="clear">清除缓存</button>
+    <a id="issues" target="_blank" rel="noreferrer" hidden>反馈问题</a>
+    <a id="repository" target="_blank" rel="noreferrer" hidden>GitHub</a>
+  </footer>
+  <script type="module" src="./main.ts"></script>
+</body>
+</html>

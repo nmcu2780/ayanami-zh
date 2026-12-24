@@ -1,0 +1,14 @@
+{
+  "name": "ayanami-zh-translation",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "source": "node scripts/source.ts",
+    "check": "node scripts/check.ts",
+    "todo": "node scripts/todo.ts",
+    "build": "node scripts/build.ts",
+    "upstream": "node scripts/upstream.ts"
+  }
+}

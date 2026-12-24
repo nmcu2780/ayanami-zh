@@ -1,0 +1,29 @@
+{
+  "name": "ayanami-zh",
+  "description": "《绫波育成计划 Master Edition》网页版的简体中文扩展",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "seed": "node scripts/seed.ts",
+    "dev": "npm run seed && wxt",
+    "dev:firefox": "npm run seed && wxt -b firefox",
+    "build": "npm run seed && wxt build && wxt build -b firefox",
+    "zip": "npm run seed && wxt zip && wxt zip -b firefox && cp .output/ayanami-zh-$npm_package_version-firefox.zip .output/ayanami-zh-$npm_package_version.xpi",
+    "check": "wxt prepare && tsc --noEmit",
+    "test": "node --test tests/*.test.ts",
+    "test:e2e": "node tests/e2e.ts",
+    "test:firefox": "node tests/firefox.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "playwright-core": "^1.66.1",
+    "puppeteer-core": "^26.3.0",
+    "typescript": "^7.1.2",
+    "web-ext": "^10.10.0",
+    "wxt": "^0.21.5"
+  }
+}

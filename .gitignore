@@ -1,0 +1,9 @@
+node_modules/
+.source/
+dist/
+dist-upstream/
+.output/
+.wxt/
+extension/public/seed/
+.env
+.env.*
