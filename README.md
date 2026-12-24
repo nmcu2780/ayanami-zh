@@ -4,7 +4,7 @@
 
 安装后照常打开游戏网站，语言列表里会多出“简体中文”。浏览器首选语言是中文时自动选中，否则在标题画面选一次，游戏会记住。游戏本体、图片、音乐和存档都沿用原网站。
 
-支持 Chromium 140 及以上（Chrome、Edge、Helium 等）、Firefox 142 及以上和 Zen。
+支持 Chromium 132 及以上（Chrome、Edge、Helium 等）、Firefox 142 及以上和 Zen。
 
 ## 当前进度
 

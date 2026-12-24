@@ -12,7 +12,7 @@ export default defineConfig({
         gecko: { id: 'ayanami-zh@nmcu2780.github.io', strict_min_version: '142.0', data_collection_permissions: { required: ['none'] } },
       },
     }),
-    ...(browser === 'chrome' && { minimum_chrome_version: '140' }), // Uint8Array.toHex
+    ...(browser === 'chrome' && { minimum_chrome_version: '132' }), // Response.bytes
   }),
   zip: { artifactTemplate: '{{name}}-{{version}}-{{browser}}.zip' },
 });
