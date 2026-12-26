@@ -1,7 +1,7 @@
 {
   "name": "ayanami-zh",
   "description": "《绫波育成计划 Master Edition》网页版的简体中文扩展",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
   "engines": {
